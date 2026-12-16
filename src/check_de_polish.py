@@ -1,4 +1,4 @@
-"""Effect of the polishing step on the Differential Evolution results (Table 3).
+"""Effect of the polishing step on the Differential Evolution results (Supplementary Table S2).
 
 Re-creates the data and fitted RF/MLP pressure surrogates exactly as PBX_RHO_optimizer.py
 does (Sections 0-2), then repeats the 30 DE runs with polish=False and with polish=True.

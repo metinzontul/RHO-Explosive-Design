@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Figure 9: Direct K-J pressure of the candidate returned by each of the 30 runs,
+Figure 2: Direct K-J pressure of the candidate returned by each of the 30 runs,
 for the RF, MLP and direct K-J search arms (common outcome scale).
 
 Reads run_level_candidates.csv written by PBX_RHO_optimizer.py.
@@ -61,5 +61,5 @@ for sp in ("top", "right"):
     ax.spines[sp].set_visible(False)
 ax.legend(title="Search objective", loc="lower right", frameon=False, fontsize=10)
 plt.tight_layout()
-plt.savefig(os.path.join(here, "Figure9_Common_Outcome_KJ.png"), dpi=600, bbox_inches="tight")
-print("Saved Figure9_Common_Outcome_KJ.png")
+plt.savefig(os.path.join(here, "Figure2_Common_Outcome_KJ.png"), dpi=600, bbox_inches="tight")
+print("Saved Figure2_Common_Outcome_KJ.png")

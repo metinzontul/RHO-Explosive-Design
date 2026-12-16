@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Figure 11: SHAP attributions of the fitted surrogates versus the attributions of the known
+Figure 4: SHAP attributions of the fitted surrogates versus the attributions of the known
 K-J pressure model. (a) Mean |SHAP| per component; (b) per-composition RF attributions
 against K-J attributions for the default TreeSHAP and the simplex-consistent explanation.
 Reads shap_comparison_values.csv written by PBX_RHO_optimizer.py (Section 10).
@@ -70,5 +70,5 @@ for ax in (ax1, ax2):
     for sp in ("top", "right"):
         ax.spines[sp].set_visible(False)
 plt.tight_layout()
-plt.savefig(os.path.join(here, "Figure11_SHAP_vs_KJ.png"), dpi=600, bbox_inches="tight")
-print("Saved Figure11_SHAP_vs_KJ.png")
+plt.savefig(os.path.join(here, "Figure4_SHAP_vs_KJ.png"), dpi=600, bbox_inches="tight")
+print("Saved Figure4_SHAP_vs_KJ.png")

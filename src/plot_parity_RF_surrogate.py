@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Parity plots of the RF pressure and velocity surrogates (Figures 2a and 2b).
+Parity plots of the RF pressure and velocity surrogates (Supplementary Figures S2a and S2b).
 Uses the closed-balance K-J model and checks the errors against Logs.txt.
 
 Author: Prof. Dr. Metin Zontul
@@ -153,7 +153,7 @@ ax1.text(
 ax1.grid(True, linestyle=":", alpha=0.7)
 ax1.legend(loc="lower right", framealpha=0.95)
 plt.tight_layout()
-plt.savefig("Figure2a_Detonation_Pressure_Parity.png", dpi=600, bbox_inches="tight")
+plt.savefig("FigureS2a_Pressure_Parity.png", dpi=600, bbox_inches="tight")
 plt.show()
 
 fig2, ax2 = plt.subplots(figsize=(7.5, 6.2))
@@ -172,5 +172,5 @@ ax2.text(
 ax2.grid(True, linestyle=":", alpha=0.7)
 ax2.legend(loc="lower right", framealpha=0.95)
 plt.tight_layout()
-plt.savefig("Figure2b_Detonation_Velocity_Parity.png", dpi=600, bbox_inches="tight")
+plt.savefig("FigureS2b_Velocity_Parity.png", dpi=600, bbox_inches="tight")
 plt.show()

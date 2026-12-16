@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "RHO-Explosive-Design"
-version: "1.1.0"
-date-released: "2026-11-22"
+version: "1.2.0"
+date-released: "2026-12-16"
 authors:
   - family-names: Mert
     given-names: Yılmaz

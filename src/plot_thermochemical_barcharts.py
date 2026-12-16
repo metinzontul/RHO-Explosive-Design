@@ -2,7 +2,7 @@
 """
 Direct K-J pressure and velocity of the five DE candidates on the maximum RF plateau
 (Candidates A-E) and two reference compositions; candidates are read from Logs.txt.
-Saves Figure 5 (Pressure) and Figure 6 (Velocity) at 600 DPI.
+Saves Supplementary Figures S4 (pressure) and S5 (velocity) at 600 DPI.
 
 Author: Prof. Dr. Metin Zontul
 Date: November 2026
@@ -170,7 +170,7 @@ for bar in bars1:
         bbox=text_bbox, zorder=5,
     )
 plt.tight_layout()
-plt.savefig("Figure5_Detonation_Pressure.png", dpi=600, bbox_inches="tight")
+plt.savefig("FigureS4_KJ_Pressure_Candidates.png", dpi=600, bbox_inches="tight")
 plt.show()
 
 fig2, ax2 = plt.subplots(figsize=(9.0, 6.8))
@@ -196,5 +196,5 @@ for bar in bars2:
         bbox=text_bbox, zorder=5,
     )
 plt.tight_layout()
-plt.savefig("Figure6_Detonation_Velocity.png", dpi=600, bbox_inches="tight")
+plt.savefig("FigureS5_KJ_Velocity_Candidates.png", dpi=600, bbox_inches="tight")
 plt.show()

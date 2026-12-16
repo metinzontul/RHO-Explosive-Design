@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Cross-Validation Boxplots for the RF Surrogate (Figure 3)
+Cross-Validation Boxplots for the RF Surrogate (Supplementary Figure S3)
 Evaluates 10 repeats (seeds 10..100) x 5 folds with closed C-H-N-O balance.
 
 Author: Prof. Dr. Metin Zontul
@@ -140,5 +140,5 @@ ax.text(1, np.mean(all_cv_p) - 0.002, f"Mean: {np.mean(all_cv_p):.4f}", ha="cent
 ax.text(2, np.mean(all_cv_d) - 0.002, f"Mean: {np.mean(all_cv_d):.4f}", ha="center", fontsize=11, fontweight="bold")
 
 plt.tight_layout()
-plt.savefig("Figure3_CV_Boxplots.png", dpi=600, bbox_inches="tight")
+plt.savefig("FigureS3_CV_Boxplots.png", dpi=600, bbox_inches="tight")
 plt.show()

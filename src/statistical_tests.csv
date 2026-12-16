@@ -1,0 +1,84 @@
+family,outcome,context,A,B,n_A,n_B,mean_A,mean_B,diff_mean_A_minus_B,boot95_lo,boot95_hi,A12,U,p_raw,p_holm,significant_holm_0.05
+F1 objectives within solver,direct K-J P at returned candidate,DE,RF,MLP,30,30,20.966,20.9876,-0.0215973,-0.0440413,-0.000567019,0.377778,340,0.10547,0.73829,False
+F1 objectives within solver,direct K-J P at returned candidate,DE,RF,Direct K-J,30,30,20.966,20.9798,-0.0138126,-0.0361224,0.00808452,0.451667,406.5,0.524946,1,False
+F1 objectives within solver,direct K-J P at returned candidate,DE,MLP,Direct K-J,30,30,20.9876,20.9798,0.00778465,-0.00929995,0.0253261,0.596667,537,0.200861,1,False
+F1 objectives within solver,direct K-J P at returned candidate,DA (L-BFGS-B),RF,MLP,30,30,20.9919,21.0368,-0.0448637,-0.0518481,-0.0382076,0,0,1.21178e-12,1.57531e-11,True
+F1 objectives within solver,direct K-J P at returned candidate,DA (L-BFGS-B),RF,Direct K-J,30,30,20.9919,21.0368,-0.0448637,-0.0518942,-0.0381938,0,0,1.21178e-12,1.57531e-11,True
+F1 objectives within solver,direct K-J P at returned candidate,DA (L-BFGS-B),MLP,Direct K-J,30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F1 objectives within solver,direct K-J P at returned candidate,DA (none),RF,MLP,30,30,20.9919,21.0119,-0.0200075,-0.0289997,-0.0111613,0.206667,186,9.79171e-05,0.00107709,True
+F1 objectives within solver,direct K-J P at returned candidate,DA (none),RF,Direct K-J,30,30,20.9919,21.0093,-0.0173706,-0.0263903,-0.00839347,0.235556,212,0.000445919,0.00445919,True
+F1 objectives within solver,direct K-J P at returned candidate,DA (none),MLP,Direct K-J,30,30,21.0119,21.0093,0.00263686,-0.00545651,0.0106923,0.56,504,0.428925,1,False
+F1 objectives within solver,direct K-J P at returned candidate,BH (L-BFGS-B),RF,MLP,30,30,21.0331,21.0368,-0.00367917,-0.00782113,-0.000590062,0.416667,375,0.0215772,0.194195,False
+F1 objectives within solver,direct K-J P at returned candidate,BH (L-BFGS-B),RF,Direct K-J,30,30,21.0331,21.0368,-0.00367917,-0.00778822,-0.000590062,0.416667,375,0.0215772,0.194195,False
+F1 objectives within solver,direct K-J P at returned candidate,BH (L-BFGS-B),MLP,Direct K-J,30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F1 objectives within solver,direct K-J P at returned candidate,BH (N-M),RF,MLP,30,30,20.9951,21.0368,-0.0417053,-0.0463045,-0.0365251,0,0,7.59542e-13,1.13931e-11,True
+F1 objectives within solver,direct K-J P at returned candidate,BH (N-M),RF,Direct K-J,30,30,20.9951,21.0368,-0.0417053,-0.0463028,-0.0365415,0,0,7.59542e-13,1.13931e-11,True
+F1 objectives within solver,direct K-J P at returned candidate,BH (N-M),MLP,Direct K-J,30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DE,DA (L-BFGS-B),30,30,20.966,20.9919,-0.0258653,-0.0457118,-0.00774666,0.365556,329,0.074827,0.823097,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DE,DA (none),30,30,20.966,20.9919,-0.0258653,-0.0457083,-0.00746892,0.365556,329,0.074827,0.823097,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DE,BH (L-BFGS-B),30,30,20.966,21.0331,-0.0670498,-0.0865677,-0.049534,0.0211111,19,3.89936e-11,7.01884e-10,True
+F2 solvers within objective,direct K-J P at returned candidate,RF,DE,BH (N-M),30,30,20.966,20.9951,-0.0290237,-0.0481933,-0.0114295,0.352222,317,0.0483348,0.580018,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DA (L-BFGS-B),DA (none),30,30,20.9919,20.9919,0,-0.00977731,0.00979588,0.5,450,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DA (L-BFGS-B),BH (L-BFGS-B),30,30,20.9919,21.0331,-0.0411845,-0.0492179,-0.0334798,0.03,27,8.86975e-11,1.41916e-09,True
+F2 solvers within objective,direct K-J P at returned candidate,RF,DA (L-BFGS-B),BH (N-M),30,30,20.9919,20.9951,-0.00315841,-0.0117243,0.00492823,0.522222,470,0.771377,1,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,DA (none),BH (L-BFGS-B),30,30,20.9919,21.0331,-0.0411845,-0.049152,-0.0331773,0.03,27,8.86975e-11,1.41916e-09,True
+F2 solvers within objective,direct K-J P at returned candidate,RF,DA (none),BH (N-M),30,30,20.9919,20.9951,-0.00315841,-0.0117882,0.00518541,0.522222,470,0.771377,1,False
+F2 solvers within objective,direct K-J P at returned candidate,RF,BH (L-BFGS-B),BH (N-M),30,30,21.0331,20.9951,0.0380261,0.0316929,0.0438304,0.974444,877,4.04954e-11,7.01884e-10,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DE,DA (L-BFGS-B),30,30,20.9876,21.0368,-0.0491317,-0.0618869,-0.0380134,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DE,DA (none),30,30,20.9876,21.0119,-0.0242755,-0.0377242,-0.0114107,0.256667,231,0.00123618,0.0160704,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DE,BH (L-BFGS-B),30,30,20.9876,21.0368,-0.0491317,-0.0614658,-0.0381462,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DE,BH (N-M),30,30,20.9876,21.0368,-0.0491317,-0.0615975,-0.0378888,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DA (L-BFGS-B),DA (none),30,30,21.0368,21.0119,0.0248562,0.0193186,0.0307505,1,900,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DA (L-BFGS-B),BH (L-BFGS-B),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DA (L-BFGS-B),BH (N-M),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DA (none),BH (L-BFGS-B),30,30,21.0119,21.0368,-0.0248562,-0.0307468,-0.0192797,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,DA (none),BH (N-M),30,30,21.0119,21.0368,-0.0248562,-0.0307165,-0.0193045,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,MLP,BH (L-BFGS-B),BH (N-M),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DE,DA (L-BFGS-B),30,30,20.9798,21.0368,-0.0569163,-0.0707282,-0.0454766,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DE,DA (none),30,30,20.9798,21.0093,-0.0294233,-0.0442054,-0.0165698,0.196667,177,5.60728e-05,0.000785019,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DE,BH (L-BFGS-B),30,30,20.9798,21.0368,-0.0569163,-0.0706138,-0.0455445,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DE,BH (N-M),30,30,20.9798,21.0368,-0.0569163,-0.0705475,-0.0455816,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DA (L-BFGS-B),DA (none),30,30,21.0368,21.0093,0.027493,0.0220396,0.0333221,1,900,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DA (L-BFGS-B),BH (L-BFGS-B),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DA (L-BFGS-B),BH (N-M),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DA (none),BH (L-BFGS-B),30,30,21.0093,21.0368,-0.027493,-0.0334659,-0.021988,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,DA (none),BH (N-M),30,30,21.0093,21.0368,-0.027493,-0.033433,-0.021977,0,0,1.21178e-12,3.63534e-11,True
+F2 solvers within objective,direct K-J P at returned candidate,Direct K-J,BH (L-BFGS-B),BH (N-M),30,30,21.0368,21.0368,0,0,0,0.5,,1,1,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DE,DA (L-BFGS-B),30,30,21.0625,21.0642,-0.00171204,-0.0159159,0.0133461,0.401111,361,0.146244,0.668861,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DE,DA (none),30,30,21.0625,21.0642,-0.00171204,-0.0162455,0.0135391,0.401111,361,0.146244,0.668861,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DE,BH (L-BFGS-B),30,30,21.0625,21.0774,-0.0148537,-0.0253645,-0.00635172,0.427778,385,0.313576,0.668861,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DE,BH (N-M),30,30,21.0625,21.0792,-0.0166393,-0.0272773,-0.00798983,0.233333,210,5.3113e-06,4.78017e-05,True
+F3 solvers on RF search score,RF-predicted P (search score),RF,DA (L-BFGS-B),DA (none),30,30,21.0642,21.0642,0,-0.0156556,0.0157345,0.5,450,1,1,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DA (L-BFGS-B),BH (L-BFGS-B),30,30,21.0642,21.0774,-0.0131417,-0.0252657,-0.00327644,0.611111,550,0.111477,0.668861,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DA (L-BFGS-B),BH (N-M),30,30,21.0642,21.0792,-0.0149272,-0.0270513,-0.00473296,0.333333,300,0.000649511,0.00519609,True
+F3 solvers on RF search score,RF-predicted P (search score),RF,DA (none),BH (L-BFGS-B),30,30,21.0642,21.0774,-0.0131417,-0.0254085,-0.00313254,0.611111,550,0.111477,0.668861,False
+F3 solvers on RF search score,RF-predicted P (search score),RF,DA (none),BH (N-M),30,30,21.0642,21.0792,-0.0149272,-0.0274517,-0.00513343,0.333333,300,0.000649511,0.00519609,True
+F3 solvers on RF search score,RF-predicted P (search score),RF,BH (L-BFGS-B),BH (N-M),30,30,21.0774,21.0792,-0.00178556,-0.00207125,-0.00149987,0.0833333,75,8.98585e-11,8.98585e-10,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=25",RF,Direct K-J,50,30,0.88489,0.596455,0.288435,0.111657,0.477145,0.644667,967,0.0314174,0.471261,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=25",MLP,Direct K-J,50,30,0.0842655,0.596455,-0.512189,-0.603728,-0.420944,0.012,18,3.52734e-13,9.87655e-12,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=50",RF,Direct K-J,50,30,0.7354,0.348589,0.38681,0.214619,0.563461,0.703,1054.5,0.0025178,0.0428026,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=50",MLP,Direct K-J,50,30,0.0719218,0.348589,-0.276668,-0.357065,-0.197918,0.113667,170.5,8.5357e-09,2.21928e-07,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=100",RF,Direct K-J,50,30,0.338893,0.149052,0.189841,0.124806,0.256793,0.806667,1210,4.95822e-06,0.000104123,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=100",MLP,Direct K-J,50,30,0.0722605,0.149052,-0.0767916,-0.112612,-0.0418144,0.259667,389.5,0.000342275,0.00650323,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=200",RF,Direct K-J,50,30,0.352473,0.0575717,0.294901,0.250672,0.34013,0.985333,1478,4.8301e-13,1.30413e-11,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=200",MLP,Direct K-J,50,30,0.0722183,0.0575717,0.0146466,-0.00221568,0.0310367,0.639333,959,0.038076,0.494988,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=400",RF,Direct K-J,50,30,0.21935,0.0569163,0.162433,0.123293,0.201005,0.883333,1325,1.13357e-08,2.83393e-07,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=400",MLP,Direct K-J,50,30,0.0448925,0.0569163,-0.0120238,-0.0268023,0.00153241,0.385333,578,0.0879687,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=800",RF,Direct K-J,50,30,0.119943,0.0569163,0.0630265,0.0289242,0.101655,0.642,963,0.0347,0.4858,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=800",MLP,Direct K-J,50,30,0.0484506,0.0569163,-0.00846572,-0.0234562,0.0050469,0.418333,627.5,0.224809,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=1545",RF,Direct K-J,50,30,0.139044,0.0569163,0.0821272,0.0508837,0.114875,0.732667,1099,0.000533353,0.00960036,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"DE, B=1545",MLP,Direct K-J,50,30,0.0471525,0.0569163,-0.00976379,-0.024475,0.00345538,0.414333,621.5,0.202684,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=25",RF,Direct K-J,50,30,0.495864,0,0.495864,0.351052,0.65152,0.77,1155,1.75454e-06,4.03543e-05,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=25",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=50",RF,Direct K-J,50,30,0.363479,0,0.363479,0.250705,0.481007,0.78,1170,9.79479e-07,2.35075e-05,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=50",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=100",RF,Direct K-J,50,30,0.0749228,0,0.0749228,0.0422471,0.112386,0.69,1035,0.000150637,0.00301275,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=100",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=200",RF,Direct K-J,50,30,0.164202,0,0.164202,0.105145,0.230792,0.76,1140,3.28523e-06,7.22751e-05,True
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=200",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=400",RF,Direct K-J,50,30,0.0238975,0,0.0238975,0.00824474,0.0444734,0.59,885,0.0148294,0.237271,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=400",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=800",RF,Direct K-J,50,30,0.000459493,0,0.000459493,0,0.00114873,0.52,780,0.278333,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=800",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=1545",RF,Direct K-J,50,30,0.00535255,0,0.00535255,0,0.0160577,0.51,765,0.453992,1,False
+F4 budget levels: surrogate vs direct,gap to grid reference,"BH (L-BFGS-B), B=1545",MLP,Direct K-J,50,30,0,0,0,0,0,0.5,,1,1,False

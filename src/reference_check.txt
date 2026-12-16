@@ -1,0 +1,7 @@
+501 x 501 grid: max P = 21.036762 GPa at RDX/TNT/HTPB = 75.000/10.000/15.000%
+2001 x 2001 grid: max P = 21.036762 GPa at RDX/TNT/HTPB = 75.000/10.000/15.000%
+  finite differences along TNT:  all negative = True (max -4.012e-04 GPa per step)
+  finite differences along HTPB: all negative = True (max -1.905e-03 GPa per step)
+  P range on the grid: 14.9487 to 21.0368 GPa
+Multistart (200 L-BFGS-B + 200 Nelder-Mead, bounded): best P = 21.036762 GPa at TNT/HTPB = 10.0000/15.0000% (Nelder-Mead)
+Vertex value P(TNT=10%, HTPB=15%) = 21.036762 GPa

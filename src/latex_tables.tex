@@ -3,7 +3,7 @@
 \begin{table}[H]
 \caption{Direct K--J pressure of the candidate returned by each of the 30 runs. Search score: mean value of the
 objective used during search (RF, MLP or direct K--J pressure). K--J columns: direct K--J pressure at the returned
-composition (common outcome); SD with $\mathrm{ddof}=0$, as in Table 3. Gap: mean distance from the maximum direct
+composition (common outcome); SD with $\mathrm{ddof}=0$, as in Table S2. Gap: mean distance from the maximum direct
 K--J pressure in the search region (21.0368 GPa, $501\times501$ grid). $|\Delta P|$: mean absolute difference between
 search score and direct K--J pressure. All pressures in GPa. DE, Differential Evolution (polish=False); DA, Dual Annealing; BH, Basin-Hopping; local search in parentheses (N--M, Nelder--Mead).\label{tab5}}
 \begin{adjustwidth}{-\extralength}{0cm}
@@ -124,10 +124,9 @@ Evolution (polish=False); BH, Basin-Hopping with L-BFGS-B.\label{tab8}}
 
 \begin{table}[H]
 \caption{SHAP attributions for pressure on the 300 held-out compositions compared with the attributions of the
-K--J model that generated the targets. Default TreeSHAP evaluates the RF on coalitions whose mass fractions do not
-sum to one; the simplex-consistent explanation rescales every coalition to the simplex before evaluation, as the
-K--J implementation does. Kernel explanations use the same 100-composition background and enumerate all coalitions.
-Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J attributions.\label{tab9}}
+K--J model that generated the targets. Default TreeSHAP (tree-path-dependent, no background) does not impose the unit-sum constraint on coalitions; the simplex-consistent explanation rescales every coalition to the simplex before evaluation, as the
+K--J implementation does (Equation~(17)). Kernel explanations use the same 100-composition background and enumerate all coalitions.
+Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J attributions, given to four decimals; no value equals one exactly.\label{tab9}}
 \begin{adjustwidth}{-\extralength}{0cm}
 \small
 \begin{tabularx}{\fulllength}{lCCCCCCCCC}
@@ -137,9 +136,9 @@ Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J a
 \textbf{Explanation} & \textbf{RDX} & \textbf{TNT} & \textbf{HTPB} & \textbf{RDX} & \textbf{TNT} & \textbf{HTPB} & \textbf{RDX} & \textbf{TNT} & \textbf{HTPB}\\
 \midrule
 K--J model (reference) & 2.800 & 1.114 & 4.309 & --- & --- & --- & --- & --- & ---\\
-RF, default TreeSHAP & 1.339 & 0.066 & 5.604 & 1.877 & 1.509 & 1.861 & +0.935 & $-$0.803 & +0.985\\
-RF, simplex-consistent & 2.770 & 1.133 & 4.302 & 0.078 & 0.060 & 0.087 & +1.000 & +0.999 & +1.000\\
-MLP, simplex-consistent & 2.804 & 1.112 & 4.312 & 0.040 & 0.034 & 0.062 & +1.000 & +1.000 & +1.000\\
+RF, default TreeSHAP & 1.339 & 0.066 & 5.604 & 1.877 & 1.509 & 1.861 & +0.9347 & $-$0.8027 & +0.9853\\
+RF, simplex-consistent & 2.770 & 1.133 & 4.302 & 0.078 & 0.060 & 0.087 & +0.9998 & +0.9993 & +0.9999\\
+MLP, simplex-consistent & 2.804 & 1.112 & 4.312 & 0.040 & 0.034 & 0.062 & +0.9999 & +0.9997 & +0.9999\\
 \bottomrule
 \end{tabularx}
 \end{adjustwidth}

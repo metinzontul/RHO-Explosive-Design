@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Ternary pressure plot for the RF-selected formulation (Figure 4).
+Ternary pressure plot for the RF-selected formulation (Figure 1).
 Direct K-J pressure surface (closed C-H-N-O balance) with the constrained search
 region, the DE candidate read from Logs.txt and an inset of the TNT-HTPB corner.
 
@@ -240,5 +240,5 @@ plt.title("Direct K–J Pressure Surface & RF-Selected Candidate", fontsize=15, 
 tax.clear_matplotlib_ticks()
 tax._redraw_labels()
 plt.tight_layout()
-plt.savefig("Figure4_Ternary_Plot.png", dpi=600, bbox_inches="tight")
+plt.savefig("Figure1_Ternary_Pressure.png", dpi=600, bbox_inches="tight")
 plt.show()

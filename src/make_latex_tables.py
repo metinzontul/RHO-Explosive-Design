@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Builds LaTeX Tables 5-9 of the article from the CSV files written by
+Builds LaTeX Tables 2–4 and S2–S5 of the article from the CSV files written by
 PBX_RHO_optimizer.py. Output: latex_tables.tex
 """
 
@@ -28,7 +28,7 @@ P_REF = summ.KJ_mean.iloc[0] + summ.gap_mean.iloc[0]
 out.append(r"""\begin{table}[H]
 \caption{Direct K--J pressure of the candidate returned by each of the 30 runs. Search score: mean value of the
 objective used during search (RF, MLP or direct K--J pressure). K--J columns: direct K--J pressure at the returned
-composition (common outcome); SD with $\mathrm{ddof}=0$, as in Table 3. Gap: mean distance from the maximum direct
+composition (common outcome); SD with $\mathrm{ddof}=0$, as in Table S2. Gap: mean distance from the maximum direct
 K--J pressure in the search region (%.4f GPa, $501\times501$ grid). $|\Delta P|$: mean absolute difference between
 search score and direct K--J pressure. All pressures in GPa. ABBR\label{tab5}}
 \begin{adjustwidth}{-\extralength}{0cm}
@@ -100,7 +100,7 @@ out.append(r"""\bottomrule
 \end{table}
 """)
 
-# Table 8: equal direct K-J call budget (Section 9 of the log)
+# Table 3: equal direct K-J call budget (Section 9 of the log)
 eb_path = os.path.join(here, "equal_budget_summary.csv")
 if os.path.exists(eb_path):
     eb = pd.read_csv(eb_path)
@@ -132,16 +132,15 @@ Evolution (polish=False); BH, Basin-Hopping with L-BFGS-B.\label{tab8}}
 \end{table}
 """)
 
-# Table 9: SHAP attributions vs attributions of the known K-J model (Section 10 of the log)
+# Table 4: SHAP attributions vs attributions of the reference K-J model (Section 10 of the log)
 sh_path = os.path.join(here, "shap_comparison_summary.csv")
 if os.path.exists(sh_path):
     sh = pd.read_csv(sh_path)
     out.append(r"""\begin{table}[H]
 \caption{SHAP attributions for pressure on the 300 held-out compositions compared with the attributions of the
-K--J model that generated the targets. Default TreeSHAP evaluates the RF on coalitions whose mass fractions do not
-sum to one; the simplex-consistent explanation rescales every coalition to the simplex before evaluation, as the
-K--J implementation does. Kernel explanations use the same 100-composition background and enumerate all coalitions.
-Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J attributions.\label{tab9}}
+K--J model that generated the targets. Default TreeSHAP (tree-path-dependent, no background) does not impose the unit-sum constraint on coalitions; the simplex-consistent explanation rescales every coalition to the simplex before evaluation, as the
+K--J implementation does (Equation~(17)). Kernel explanations use the same 100-composition background and enumerate all coalitions.
+Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J attributions, given to four decimals; no value equals one exactly.\label{tab9}}
 \begin{adjustwidth}{-\extralength}{0cm}
 \small
 \begin{tabularx}{\fulllength}{lCCCCCCCCC}
@@ -160,7 +159,7 @@ Mean $|\mathrm{SHAP}|$ and RMSE in GPa; $r$, Pearson correlation with the K--J a
             cells += ["---"] * 6
         else:
             cells += [f"{r[f'rmse_{f}']:.3f}" for f in ["RDX", "TNT", "HTPB"]]
-            cells += [f"{r[f'r_{f}']:+.3f}".replace("-", "$-$") for f in ["RDX", "TNT", "HTPB"]]
+            cells += [f"{r[f'r_{f}']:+.4f}".replace("-", "$-$") for f in ["RDX", "TNT", "HTPB"]]
         out.append(names[r.explanation] + " & " + " & ".join(cells) + r"\\")
     out.append(r"""\bottomrule
 \end{tabularx}

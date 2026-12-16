@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Figure 10: Gap to the regional maximum of direct K-J pressure versus the number of
+Figure 3: Gap to the regional maximum of direct K-J pressure versus the number of
 direct K-J calls, for surrogate-assisted search (RF, MLP) and direct search.
 Reads equal_budget_summary.csv written by PBX_RHO_optimizer.py (Section 9).
 """
@@ -43,5 +43,5 @@ axes[1].legend(loc="upper right", frameon=False, fontsize=10)
 fig.supxlabel("Direct K–J calls per run (surrogate: training draws + 1 recalculation; direct: search evaluations)",
               fontsize=12)
 plt.tight_layout()
-plt.savefig(os.path.join(here, "Figure10_Equal_Budget.png"), dpi=600, bbox_inches="tight")
-print("Saved Figure10_Equal_Budget.png")
+plt.savefig(os.path.join(here, "Figure3_Budget_Levels.png"), dpi=600, bbox_inches="tight")
+print("Saved Figure3_Budget_Levels.png")
